@@ -1,0 +1,12 @@
+:root {
+  --night: #1B2340;
+  --signal: #FF6B35;
+  --stellar: #3EC1D3;
+  --sand: #F2E9DC;
+}
+body { font-family: Inter, sans-serif; background: var(--sand); color: var(--night); margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; padding: 1rem; }
+.campaign-card { background: white; border-radius: 12px; padding: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+.progress-bar { background: #eee; border-radius: 6px; height: 8px; overflow: hidden; }
+.progress-fill { background: var(--signal); height: 100%; }
+.modal { position: fixed; inset: 0; background: rgba(27,35,64,0.6); display: flex; align-items: center; justify-content: center; }
